@@ -5,20 +5,18 @@ To write a python program to implement multivariate linear regression and predic
 1.	Hardware – PCs
 2.	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
-### Step1
-import pandas as pd.
-### Step2
-Read the csv file.
-
-### Step3
-Get the value of X and y variables
-
-### Step4
-Create the linear regression model and fit.
-
-### Step5
-Predict the CO2 emission of a car where the weight is 2300kg, and the volume is 1300cm cube.
-
+```
+Step 1: Import the required modules.
+Step 2: Read the CSV file into a DataFrame.
+Step 3: Separate the input variables X and the output variable y.
+Step 4: Create the Linear Regression model object.
+Step 5: Fit the model with X and y.
+Step 6: Display the coefficients and the intercept.
+Step 7: Create a test input DataFrame.
+Step 8: Predict the CO2 emission.
+Step 9: Print the predicted value.
+Step 10: End.
+```
 ## Program:
 ```
 Developed by : Amrita B S
