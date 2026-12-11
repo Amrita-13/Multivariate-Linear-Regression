@@ -38,8 +38,8 @@ predictedCO2 = regr.predict(pd.DataFrame([[3300, 1300]], columns=['Weight', 'Vol
 print('Predicted CO2 for the corresponding weight and volume:', predictedCO2)
 ```
 ## Output:
-![Output Image](image.png)
-<br>
+<img width="862" height="650" alt="image" src="https://github.com/user-attachments/assets/ec11457e-ff47-4390-81bb-496d81743c92" />
+<img width="983" height="737" alt="image" src="https://github.com/user-attachments/assets/858e83c8-fbf7-4f6a-b5e9-7e3f85e7b459" />
 
 ## Result
 Thus the multivariate linear regression is implemented and predicted the output using python program.
